@@ -1,0 +1,10 @@
+{
+  "folder_name": "nagamani",
+  "source": "CAD",
+  "live_api": "https://api.currencylayer.com/live?",
+  "access_key": "b2a2b56dd3d8d74513c81316d21f5331",
+  "currencies": "KGS,MAD,NZD,RUB,PKR,SGD,TRY,USD,EUR,JPY,GBP,AUD,CAD,CHF,CNY,CNH,HKD,INR,KRW,TWD,THB,IDR,MYR,PHP,VND,BRL,MXN,CLP,COP,ARS,AOA",
+  "bucket_name": "mhk-training-september",
+  "project_name": "Currency Data Cleaning",
+  "old_bucket_name":"mhk-training-september-2"
+}

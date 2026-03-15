@@ -1,0 +1,28 @@
+api:
+  live:
+    url: "https://api.currencylayer.com/live"
+    params:
+      access_key: "9c9095adeca8e4f3b9fdd0644fac7a73"
+      source: "CAD"
+      currencies: "KGS,MAD,NZD,RUB,PKR,SGD,TRY,USD,EUR,JPY,GBP,AUD,CAD,CHF,CNY,CNH,HKD,INR,KRW,TWD,THB,IDR,MYR,PHP,VND,BRL,MXN,CLP,COP,ARS,AOA"
+
+  historical:
+    url_template: "https://api.currencylayer.com/timeframe?access_key=9c9095adeca8e4f3b9fdd0644fac7a73&source=CAD&currencies=KGS,MAD,NZD,RUB,PKR,SGD,TRY,USD,EUR,JPY,GBP,AUD,CAD,CHF,CNY,CNH,HKD,INR,KRW,TWD,THB,IDR,MYR,PHP,VND,BRL,MXN,CLP,COP,ARS,AOA&start_date={start_date}&end_date={end_date}"
+
+database:
+  host: "localhost"
+  user: "root"
+  password: "Manu@2004"
+  database: "currencydatabase"
+  table: "Currency"
+
+watcher:
+  paths:
+    - "."
+    - "./historical_data"
+  patterns:
+    - "*.json"
+    - "*.csv"
+
+
+
